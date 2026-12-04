@@ -18,5 +18,5 @@ rsync -a "$DOTFILES/herdr-app/layouts/" "$APP/layouts/"
 rsync -a "$DOTFILES/herdr-app/themes/" "$APP/themes/"
 
 if command -v herdr-app >/dev/null; then
-  herdr-app do layout.switch '{"name":"gantoine"}' >/dev/null || true
+  herdr-app do layout.switch '{"name":"shepherd"}' >/dev/null || true
 fi

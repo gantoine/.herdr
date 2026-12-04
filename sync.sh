@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 APP="$HOME/.config/herdr-app"
 TUI="$HOME/.config/herdr"
-LAYOUT=gantoine
+LAYOUT=shepherd
 mkdir -p herdr herdr-app/layouts herdr-app/themes
 cp "$TUI/config.toml" herdr/
 cp "$APP/settings.json" "$APP/keys.json" herdr-app/
