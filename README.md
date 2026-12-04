@@ -8,6 +8,4 @@
 ./sync.sh      # ~/.config -> repo, after changing things in herdr
 ```
 
-- `pieces.txt`: the [PostHog/herdr](https://github.com/PostHog/herdr) pieces the layout's mods come from. `install.sh` clones that repo to `$POSTHOG_HERDR` (default `~/workspace/herdr`) and enables them.
-- `herdr/config.toml` → `~/.config/herdr/`
-- `herdr-app/{settings,keys}.json`, `layouts/shepherd.json` → `~/.config/herdr-app/`
+`install.sh` clones [PostHog/herdr](https://github.com/PostHog/herdr) to `$POSTHOG_HERDR` (default `~/workspace/herdr`) and enables the pieces listed in `pieces.txt`, which provide the layout's mods. It then copies `herdr/config.toml` to `~/.config/herdr/`, and `herdr-app/settings.json`, `keys.json` and `layouts/shepherd.json` to `~/.config/herdr-app/`.
