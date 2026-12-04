@@ -1,8 +1,7 @@
 # .herdr
 
 > [!NOTE]
-> This is my personal herdr setup, mostly here for reading and borrowing.
->
+> This is my personal herdr setup, mostly here for reading and borrowing.\
 > Running `install.sh` overwrites your herdr settings and keybindings.
 
 ```sh
