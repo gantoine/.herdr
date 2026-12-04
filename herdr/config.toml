@@ -6,7 +6,7 @@ new_cwd = "follow"
 [[keys.command]]
 key = "prefix+shift+c"
 type = "popup"
-command = "/Users/georges-antoine/.local/bin/phcloud"
+command = "phcloud"
 width = "80%"
 height = "80%"
 
