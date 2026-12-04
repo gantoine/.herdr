@@ -11,6 +11,7 @@ while read -r piece; do
   [ -n "$piece" ] && "$POSTHOG_HERDR/install.sh" enable "$piece"
 done < "$DOTFILES/pieces.txt"
 
+mkdir -p "$APP/layouts" "$TUI"
 cp "$DOTFILES/herdr/config.toml" "$TUI/"
 cp "$DOTFILES/herdr-app/settings.json" "$DOTFILES/herdr-app/keys.json" "$APP/"
 rsync -a "$DOTFILES/herdr-app/layouts/" "$APP/layouts/"

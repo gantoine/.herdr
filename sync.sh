@@ -4,6 +4,7 @@ cd "$(dirname "$0")"
 APP="$HOME/.config/herdr-app"
 TUI="$HOME/.config/herdr"
 LAYOUT=shepherd
+mkdir -p herdr herdr-app/layouts
 cp "$TUI/config.toml" herdr/
 cp "$APP/settings.json" "$APP/keys.json" herdr-app/
 find herdr-app/layouts -type f -delete
