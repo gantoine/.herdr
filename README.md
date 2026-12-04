@@ -1,7 +1,5 @@
 # .herdr
 
-My herdr setup. The layout I use is `shepherd` (`cmd-shift-l`).
-
 ```sh
 ./install.sh   # new machine: installs PostHog/herdr pieces, copies config, switches to shepherd
 ./sync.sh      # ~/.config -> repo, after changing things in herdr
