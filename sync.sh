@@ -8,3 +8,4 @@ cp "$TUI/config.toml" herdr/
 cp "$APP/settings.json" "$APP/keys.json" herdr-app/
 rsync -a --delete --exclude '.state' "$APP/layouts/" herdr-app/layouts/
 rsync -a --delete "$APP/themes/" herdr-app/themes/
+[ -f "$APP/.posthog-herdr-enabled" ] && cp "$APP/.posthog-herdr-enabled" pieces.txt
